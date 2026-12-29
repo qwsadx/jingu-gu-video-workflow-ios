@@ -1,0 +1,24 @@
+金咕咕炸鸡 iPhone App｜无 Mac 免费安装路线
+
+一、GitHub 云端编译（免费）
+1. 登录 https://github.com/ 创建 Public 仓库。
+2. 把本项目文件夹中的全部内容上传到仓库根目录。
+3. 点击 Actions。
+4. 选择 Build iPhone IPA (unsigned)。
+5. 点击 Run workflow。
+6. 构建完成后，在 Artifacts 下载 JinguGuVideoWorkflow-unsigned-IPA。
+7. 解压得到 JinguGuVideoWorkflow-unsigned.ipa。
+
+二、Windows + AltStore 安装
+1. 只从 https://altstore.io/ 下载 AltServer for Windows。
+2. 按 https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows 安装 AltStore 到 iPhone。
+3. Windows iTunes 使用 Microsoft Store 版本；USB 连接 iPhone、解锁并信任电脑。
+4. iPhone 开启设置 > 隐私与安全性 > 开发者模式（按系统提示重启）。
+5. 把 IPA 放进 iPhone“文件”App。
+6. AltStore Classic > My Apps > 左上角 + > 选择 IPA 安装。
+7. 打开 App 后填写 API Key。
+
+免费限制：AltStore Classic 安装的 App 通常 7 天后到期，需要定期用 AltServer/AltStore 刷新。免费 Apple Account 侧载有数量限制。App Store 上架/长期公开分发并非免费路线。
+
+费用：本工具代码、GitHub 公开仓库的标准 macOS 云端构建、AltStore Classic 均可免费；大模型 API 调用可能收费。
+安全：不要把 API Key 或 Apple Account 密码放进公开 GitHub 仓库。曾在截图中暴露过的 API Key 应撤销并更换。

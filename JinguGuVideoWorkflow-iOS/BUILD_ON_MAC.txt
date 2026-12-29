@@ -1,0 +1,14 @@
+Mac 安装步骤（快速版）
+
+1. Mac 安装并打开 Xcode。
+2. 将整个 JinguGuVideoWorkflow-iOS 文件夹复制到 Mac。
+3. 双击 JinguGuVideoWorkflow.xcodeproj。
+4. 连接 iPhone，解锁并选择“信任”。
+5. Xcode 左侧选中项目，再选中 JinguGuVideoWorkflow Target。
+6. 打开 Signing & Capabilities，勾选 Automatically manage signing。
+7. Team 选择自己的 Personal Team（先在 Xcode > Settings > Accounts 登录 Apple Account）。
+8. 如提示 Bundle Identifier 被占用，改成自己的唯一标识。
+9. 顶部设备选自己的 iPhone，按 ▶ Run。
+10. 安装后打开 App > 设置，填写新的 API Key，保存并测试连接。
+
+重要：这份交付是可用 Xcode 打开的原生 iOS 工程，不是已签名 IPA。此运行环境没有 macOS/Xcode，无法在这里签名和直接生成可安装 IPA。普通 Apple Account 的 Personal Team 适合自用测试，签名配置会定期到期；TestFlight/App Store 分发需要 Apple Developer Program 会员资格。
