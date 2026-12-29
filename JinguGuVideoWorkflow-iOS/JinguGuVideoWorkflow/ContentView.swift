@@ -210,11 +210,22 @@ private struct PickerCard<Content: View>: View {
     let icon: String
     let content: Content
 
+    init(
+        title: String,
+        icon: String,
+        @ViewBuilder content: () -> Content
+    ) {
+        self.title = title
+        self.icon = icon
+        self.content = content()
+    }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 7) {
             Label(title, systemImage: icon)
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(BrandStyle.ink)
+
             content
                 .frame(maxWidth: .infinity, alignment: .leading)
         }
