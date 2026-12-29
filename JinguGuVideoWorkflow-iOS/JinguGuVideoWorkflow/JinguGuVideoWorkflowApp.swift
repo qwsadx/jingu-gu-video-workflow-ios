@@ -1,3 +1,4 @@
+
 import SwiftUI
 
 @main
@@ -21,11 +22,19 @@ struct MainTabView: View {
     var body: some View {
         TabView {
             CreateScriptView()
-                .tabItem { Label("创作", systemImage: "sparkles.rectangle.stack") }
+                .tabItem {
+                    Label("创作", systemImage: "sparkles.rectangle.stack")
+                }
+
             HistoryView()
-                .tabItem { Label("脚本库", systemImage: "doc.text.magnifyingglass") }
+                .tabItem {
+                    Label("脚本库", systemImage: "doc.text.magnifyingglass")
+                }
+
             SettingsView()
-                .tabItem { Label("设置", systemImage: "slider.horizontal.3") }
+                .tabItem {
+                    Label("设置", systemImage: "slider.horizontal.3")
+                }
         }
     }
 }
